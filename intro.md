@@ -19,7 +19,7 @@
 
 ### **在线演示**
 * * * * *
-[http://demo.fastadmin.net/admin/index/login](http://demo.fastadmin.net/admin/index/login)
+http://demo.fastadmin.net/admin/index/login
 >[success] 用户名：admin
 > 密　码：123456
 
@@ -40,3 +40,4 @@ Git@OSC: https://git.oschina.com/karson/fastadmin
 ThinkPHP：http://www.thinkphp.cn 
 AdminLTE：https://almsaeedstudio.com 
 Bootstrap：http://getbootstrap.com 
+jQuery：http://jquery.com 

@@ -24,3 +24,12 @@
 > 密码：123456
 
 ### **界面截图**
+* * * * *
+
+
+### **特别鸣谢**
+* * * * *
+感谢以下的项目,排名不分先后
+* ThinkPHP：http://www.thinkphp.cn
+* AdminLTE：https://almsaeedstudio.com
+* Bootstrap：http://getbootstrap.com

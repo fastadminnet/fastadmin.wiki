@@ -1,12 +1,10 @@
-### FastAdmin简介
-* * * * *
 FastAdmin是一款基于ThinkPHP5+AdminLTE所开发的极速后台管理系统。
 
-### FastAdmin特性
+### 主要特性
 * * * * *
 * 基于Auth验证的权限管理系统
-	* 支持无限级父子级权限继承
-    * 支持管理员多角色
+	* 支持无限级父子级权限继承，父级的管理员可任意增删改子级管理员及权限设置
+    * 支持单管理员多角色
 	* 支持目录和控制器结构一键生成权限节点
 * 完善的前端功能组件开发
     * 基于Bootstrap开发，自适应手机、平板、PC
@@ -18,3 +16,10 @@ FastAdmin是一款基于ThinkPHP5+AdminLTE所开发的极速后台管理系统�
 * 无缝整合又拍云上传功能
 * 第三方登录(QQ、微信、微博)整合
 * Ucenter整合
+
+### 在线演示
+[http://demo.fastadmin.net/admin/index/login](http://demo.fastadmin.net/admin/index/login)
+> 用户名：admin
+> 密码：123456
+
+### 界面截图

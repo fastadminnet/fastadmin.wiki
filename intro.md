@@ -1,5 +1,7 @@
 FastAdmin简介
 * * * * *
+FastAdmin是一款基于ThinkPHP5所开发的极速后台管理系统。
+
 特性
 * * * * *
 * 基于Auth验证的权限管理系统

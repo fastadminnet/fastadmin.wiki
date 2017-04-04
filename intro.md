@@ -1,6 +1,6 @@
 # FastAdmin是一款基于ThinkPHP5+AdminLTE所开发的极速后台管理系统。
 
-### 主要特性
+### **主要特性**
 * * * * *
 * 基于Auth验证的权限管理系统
 	* 支持无限级父子级权限继承，父级的管理员可任意增删改子级管理员及权限设置
@@ -17,10 +17,10 @@
 * 第三方登录(QQ、微信、微博)整合
 * Ucenter整合
 
-### 在线演示
+### **在线演示**
 * * * * *
 [http://demo.fastadmin.net/admin/index/login](http://demo.fastadmin.net/admin/index/login)
 > 用户名：admin
 > 密码：123456
 
-### 界面截图
+### **界面截图**

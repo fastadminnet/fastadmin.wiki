@@ -21,15 +21,22 @@
 * * * * *
 [http://demo.fastadmin.net/admin/index/login](http://demo.fastadmin.net/admin/index/login)
 > 用户名：admin
-> 密码：123456
+> 密　码：123456
 
 ### **界面截图**
 * * * * *
+### **问题反馈**
+* * * * *
+在使用中有任何问题，欢迎反馈给我，可以用以下联系方式跟我交流
 
+Email: (karsonzhang#163.com, 把#换成@)
+weibo: @karsonzhang
+Github: https://github.com/karsonzhang/fastadmin 
+Git@OSC: https://git.oschina.com/karson/fastadmin
 
 ### **特别鸣谢**
 * * * * *
 感谢以下的项目,排名不分先后
-* ThinkPHP：http://www.thinkphp.cn
-* AdminLTE：https://almsaeedstudio.com
-* Bootstrap：http://getbootstrap.com
+ThinkPHP：http://www.thinkphp.cn 
+AdminLTE：https://almsaeedstudio.com 
+Bootstrap：http://getbootstrap.com 

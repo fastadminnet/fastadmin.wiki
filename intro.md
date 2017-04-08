@@ -1,4 +1,4 @@
-# FastAdmin是一款基于ThinkPHP5+AdminLTE所开发的极速后台管理系统。
+# FastAdmin是一款基于ThinkPHP5+Bootstrap所开发的极速后台管理系统。
 
 ### **主要特性**
 * * * * *
@@ -7,6 +7,7 @@
     * 支持单管理员多角色
 	* 支持目录和控制器结构一键生成权限节点
 * 完善的前端功能组件开发
+    * 基于`AdminLTE`二次开发
     * 基于`Bootstrap`开发，自适应手机、平板、PC
 	* 基于`RequireJS`进行JS模块管理，按需加载
     * 基于`Less`进行样式开发

@@ -1,4 +1,4 @@
-# FastAdmin是一款基于ThinkPHP5+Bootstrap所开发的极速后台管理系统。
+# FastAdmin是一款基于ThinkPHP5+Bootstrap的极速后台管理系统。
 
 ### **主要特性**
 * * * * *
@@ -20,7 +20,7 @@
 
 ### **在线演示**
 * * * * *
-http://demo.fastadmin.net/admin/index/login
+http://demo.fastadmin.net
 >[success] 用户名：admin
 > 密　码：123456
 

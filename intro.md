@@ -25,8 +25,8 @@ FastAdmin是一款基于ThinkPHP5+Bootstrap的极速后台管理系统。
 http://demo.fastadmin.net
 
 用户名：admin 
-
 密　码：123456
+提　示：演示站数据无法进行删除和修改，只能新增，完整体验请下载源码安装体验
 
 ## **界面截图**
 ![控制台](http://git.oschina.net/uploads/images/2017/0411/113717_e99ff3e7_10933.png "控制台")

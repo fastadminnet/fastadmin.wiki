@@ -1,0 +1,27 @@
+## **一键生成CRUD**
+
+FastAdmin可通过控制台快速的一键生成CRUD，操作非常简单，首先确保已经将FastAdmin配置好，数据库连接正确。
+
+1. 在数据库中创建一个test数据表，编辑好表字段结构，并且一定写上`字段注释`和`表注释`，FastAdmin在生成CRUD时会根据字段属性、字段注释、表注释自动生成语言包和排版。
+2. 打开控制台进入到FastAdmin根目录，也就是think文件所在的目录
+3. 执行`php think crud -t test`即可一键生成test表的CRUD
+
+更多CRUD一键生成可使用的参数请使用`php think crud --help`查看
+~~~
+php think crud --help
+Usage:
+  crud [options]
+
+Options:
+  -t, --table=TABLE              table name without prefix
+  -c, --controller[=CONTROLLER]  controller name
+  -m, --model[=MODEL]            model name
+  -f, --force[=FORCE]            force override
+  -l, --local[=LOCAL]            local model [default: 1]
+  -h, --help                     Display this help message
+  -V, --version                  Display this console version
+  -q, --quiet                    Do not output any message
+      --ansi                     Force ANSI output
+      --no-ansi                  Disable ANSI output
+  -n, --no-interaction           Do not ask any interactive question
+~~~

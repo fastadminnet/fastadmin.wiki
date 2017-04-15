@@ -2,7 +2,7 @@
 
 在FastAdmin中可以在任何位置(控制器、视图、JS)使用`__('语言标识');`调用语言包，如果语言标识不存在，则直接输出该语言标识
 
-FastAdmin中的`__`函数和ThinkPHP中的`lang`函数有些许区别
+FastAdmin中的`__`函数和ThinkPHP中的`lang`函数在传参上有些许区别
 比如`__('My name is %s', "FastAdmin");` 将会返回`My name is FastAdmin`
 
 而如果采用ThinkPHP中的lang中的写法则是`lang('My name is %s', ["FastAdmin"]);`可以看到ThinkPHP中的第二个参数必须传入数组，而FastAdmin中的__则没有这个要求，其实在多个参数时FastAdmin会忽略掉第三个参数$lang

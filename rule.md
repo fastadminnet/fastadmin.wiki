@@ -7,6 +7,8 @@ FastAdmin可通过控制台快速的一键生成后台的权限节点，同时�
 3. 执行`php think menu -c test`即可生成Test控制器的权限节点
 4. 如果想一键重置全部权限节点，可调用`php think menu -c all-controller`即可根据控制器一键重新生成后台的全部权限节点
 
+使用范例：
+![示例](image/menu-optimize.gif)
 更多CRUD一键生成可使用的参数请使用`php think menu --help`查看
 ~~~
 php think menu --help

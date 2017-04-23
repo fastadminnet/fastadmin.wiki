@@ -7,7 +7,7 @@ FastAdmin可通过控制台快速的一键生成CRUD，操作非常简单，首�
 3. 执行`php think crud -t test`即可一键生成test表的CRUD
 
 使用范例：
-![示例](image/ezgif.com-optimize.gif)
+![示例](https://box.kancloud.cn/b56b9655aef1e6c64b98eb1b264bd3bf_1061x775.gif)
 
 更多CRUD一键生成可使用的参数请使用`php think crud --help`查看
 ~~~

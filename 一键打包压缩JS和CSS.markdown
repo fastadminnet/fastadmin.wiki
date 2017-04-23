@@ -8,7 +8,7 @@ FastAdmin采用的是基于RequireJS的r.js进行JS和CSS文件的压缩打包�
 4. -m all表示前后模块均压缩 -r all表示CSS和JS均压缩，均可按需要压缩，例如`php think min -m backend -r css`表示仅压缩后台的CSS文件
 
 JS和CSS文件压缩前和压缩后浏览器请求对比(请右键查看大图)：
-![JS和CSS文件压缩前和压缩后浏览器请求对比](image/compresscompare.jpg)
+![JS和CSS文件压缩前和压缩后浏览器请求对比](https://box.kancloud.cn/282f04748bfe7e4c70d323be9e1047b9_1800x1313.jpg)
 更多一键生成JS和CSS的参数请使用`php think min --help`查看
 ~~~
 php think min --help

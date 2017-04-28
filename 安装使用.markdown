@@ -32,12 +32,7 @@ FastAdmin扩展资源包下载地址：https://git.oschina.net/karson/fastadmin/
 ## **温馨提示**
 1. 建议添加虚拟主机时绑定至public目录
 2. FastAdmin采用php think install进行安装，只需要配置好数据库连接即可，无需手动导入SQL文件
-
-**如果发现首页样式加载出错，有以下两种可能：** 
-1.很有可能是由于虚拟主机没有绑定至public目录或你将FastAdmin程序放置在二级目录了。
-解决办法：将虚拟主机绑定至public目录或修改/application/config.php中的`view_replace_str`下`__CDN__`的值
-2.没有执行bower install进行下载前端资源,导致没有生成/public/assets/libs目录及数据
-解决办法：在think文件所在目录执行`bower install`或下载FastAdmin扩展资源包解压到FastAdmin目录
+3. 如果发现无法加载样式或脚本，请在think文件所在目录执行bower install或下载FastAdmin扩展资源包解压到FastAdmin目录
 
 * * * * *
 遇到问题请到 https://git.oschina.net/karson/fastadmin/issues 反馈

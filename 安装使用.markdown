@@ -23,7 +23,8 @@ FastAdmin扩展资源包下载地址：https://git.oschina.net/karson/fastadmin/
 
 
 ## **安装步骤**
-1. 修改`app/database.php`中的数据库配置 
+> FastAdmin采用`php think install`进行安装，如果你无法执行第4步，请手动导入`application/admin/command/Install/fastadmin.sql`到你的数据库
+1. 修改`application/database.php`中的数据库配置 
 2. 安装composer后在根目录(think文件所在目录)执行 `composer install` (如果已下载FastAdmin扩展资源包可跳过)
 3. 安装bower后在根目录(think文件所在目录)执行 `bower install` (如果已下载FastAdmin扩展资源包可跳过)
 4. 最后在控制台根目录(think文件所在目录)执行`php think install`完成安装 

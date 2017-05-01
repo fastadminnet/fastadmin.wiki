@@ -27,3 +27,4 @@
 * [常见问题](常见问题.md)
     * [安装后样式无法加载样式或脚本](安装后样式无法加载样式或脚本.md)
     * [执行php think install时报php不是内部或外部命令](php think install不是内部或外部命令.md)
+    * [执行php think install时报-bash: php: command not found](bash php command not found.md)

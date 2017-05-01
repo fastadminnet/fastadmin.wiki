@@ -36,7 +36,7 @@ FastAdmin扩展资源包下载地址：https://git.oschina.net/karson/fastadmin/
 3. 如果发现无法加载样式或脚本，请在think文件所在目录执行bower install或下载FastAdmin扩展资源包解压到FastAdmin目录
 
 * * * * *
-遇到问题请加QQ群:636393962或到 https://git.oschina.net/karson/fastadmin/issues 反馈
+遇到问题请加QQ群:[636393962](https://jq.qq.com/?_wv=1027&k=487PNBb)或到 https://git.oschina.net/karson/fastadmin/issues 反馈
 
 
 

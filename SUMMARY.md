@@ -30,3 +30,4 @@
     * [执行php think install时报-bash: php: command not found](bash php command not found.md)
     * [安装后只能访问首页，其它页均报no input file specified错误](安装后只能访问首页，其它页均报no input file specified错误.md)
     * [安装后只能访问首页，其它页均报404 page not found错误](安装后只能访问首页，其它页均报404 page not found错误.md)
+    * [执行composer install时无响应且无法下载package](执行composer install时无响应且无法下载package.md)

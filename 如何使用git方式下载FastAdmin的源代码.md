@@ -12,7 +12,7 @@ https://github.com/git-for-windows/git/releases/download/v2.12.2.windows.2/Git-2
 Linux 安装 ：
 ~~~
 Centos：yum install -y git 
-Ubuntu ：apt-get install git
+Ubuntu：apt-get install git
 ~~~
 （温馨提示：注意权限问题，如果非root用户，在前面加上`sudo `）
 

@@ -32,3 +32,4 @@
     * [安装后只能访问首页，其它页均报404 page not found错误](安装后只能访问首页，其它页均报404 page not found错误.md)
     * [执行composer install时无响应且无法下载package](执行composer install时无响应且无法下载package.md)
     * [执行bower install时提示选择版本如何选择](执行bower install时提示选择版本如何选择.md)
+    * [如何使用git方式下载FastAdmin的源代码](如何使用git方式下载FastAdmin的源代码.md)

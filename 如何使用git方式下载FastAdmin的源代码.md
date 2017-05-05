@@ -46,6 +46,6 @@ git clone git@git.oschina.net:karson/fastadmin.git
 git pull
 ~~~
 
-大功告成！！
+大功告成！！以后FastAdmin有发布更新也可以使用git pull拉取最新的代码合并到你本地！
 
 特别感谢群成员：@private 提供GIT使用方法

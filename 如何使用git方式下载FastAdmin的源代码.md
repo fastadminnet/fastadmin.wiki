@@ -37,7 +37,7 @@ Linux:ssh key 所在目录：/home/amor/.ssh（这是我的路径）
 温馨提示：克隆前请先进入到你想要放置项目的目录
 执行命令：
 ~~~
-git clone git@git.oschina.net:karson/fastadmin.git
+git clone https://git.oschina.net/karson/fastadmin.git
 ~~~
 
 第四步：更新项目

@@ -5,6 +5,7 @@ FastAdmin可通过控制台快速的一键生成CRUD，操作非常简单，首�
 1. 在数据库中创建一个test数据表，编辑好表字段结构，并且一定写上`字段注释`和`表注释`，FastAdmin在生成CRUD时会根据字段属性、字段注释、表注释自动生成语言包和组件排版。
 2. 打开控制台进入到FastAdmin根目录，也就是think文件所在的目录
 3. 执行`php think crud -t test`即可一键生成test表的CRUD
+如果需要生成带目录层级的控制器则可以使用-c参数，例如`php think crud -t test -c my/test`，如此test控制器将在文件夹`mydir`目录下
 
 使用范例：
 ![示例](image/ezgif.com-optimize.gif)

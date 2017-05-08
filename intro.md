@@ -43,7 +43,7 @@ weibo: @karsonzhang
 
 Github: https://github.com/karsonzhang/fastadmin 
 
-Git@OSC: https://git.oschina.com/karson/fastadmin
+Git@OSC: https://git.oschina.net/karson/fastadmin
 
 ## **特别鸣谢**
 

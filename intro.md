@@ -58,7 +58,7 @@ Bootstrap：http://getbootstrap.com
 jQuery：http://jquery.com 
 
 
-## 版权信息
+## **版权信息**
 
 FastAdmin遵循Apache2开源协议发布，并提供免费使用。
 

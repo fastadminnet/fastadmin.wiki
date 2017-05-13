@@ -1,0 +1,1 @@
+欢迎使用FastAdmin，请点击[http://doc.fastadmin.net](http://doc.fastadmin.net)查看帮助文档
